@@ -1,0 +1,12 @@
+{
+  "modelo": "Árbol de Decisión",
+  "mejores_hiperparametros": {
+    "criterion": "entropy",
+    "max_depth": 11,
+    "max_features": null,
+    "min_samples_leaf": 494
+  },
+  "pr_auc_cv_media": 0.19203239498247693,
+  "pr_auc_cv_desviacion": 0.004650202232506428,
+  "minutos": 2.7
+}

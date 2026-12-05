@@ -1,0 +1,9 @@
+{
+  "modelo": "Regresión Logística",
+  "mejores_hiperparametros": {
+    "C": 0.0033347927286375843
+  },
+  "pr_auc_cv_media": 0.22076268643294356,
+  "pr_auc_cv_desviacion": 0.005292155899796938,
+  "minutos": 2.8
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "Random Forest",
+  "mejores_hiperparametros": {
+    "max_depth": null,
+    "max_features": 0.3,
+    "max_samples": 0.7,
+    "min_samples_leaf": 33,
+    "n_estimators": 185
+  },
+  "pr_auc_cv_media": 0.22767547015671105,
+  "pr_auc_cv_desviacion": 0.002768283860730027,
+  "minutos": 60.4
+}

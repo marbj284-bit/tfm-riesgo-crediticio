@@ -1,0 +1,16 @@
+{
+  "modelo": "XGBoost",
+  "mejores_hiperparametros": {
+    "colsample_bytree": 0.6606366193062572,
+    "gamma": 1.7503920384733784,
+    "learning_rate": 0.06907148994619694,
+    "max_depth": 3,
+    "min_child_weight": 5,
+    "n_estimators": 858,
+    "reg_lambda": 2.0710892765231237,
+    "subsample": 0.9074216057225236
+  },
+  "pr_auc_cv_media": 0.24843995126831347,
+  "pr_auc_cv_desviacion": 0.006048892360161039,
+  "minutos": 17.7
+}

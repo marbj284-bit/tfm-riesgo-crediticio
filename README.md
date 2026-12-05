@@ -18,6 +18,8 @@ notebooks/         un notebook por fase de la metodología
 reports/figuras/   figuras para la memoria
 src/config.py      rutas, semilla y parámetros
 src/preparacion.py fase 2: limpieza, partición y selección de variables
+src/modelos.py     fase 3: pipelines, espacios de búsqueda, métricas y umbral
+src/entrenar_modelos.py  fase 3: ajuste de hiperparámetros (≈ 1 h 25 min)
 ```
 
 ## Notebooks
@@ -26,6 +28,7 @@ src/preparacion.py fase 2: limpieza, partición y selección de variables
 |---|---|---|
 | `00_exploracion_datos.ipynb` | 2 | Exploración inicial del conjunto de datos |
 | `01_preprocesamiento.ipynb` | 2 | Limpieza, partición 70/15/15 y selección de variables |
+| `02_modelos.ipynb` | 3 | Comparación de modelos, umbral y evaluación en prueba (requiere ejecutar antes `python -m src.entrenar_modelos`) |
 
 ## Reproducir
 
