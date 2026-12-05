@@ -1,0 +1,71 @@
+variable,descripcion,unidad,grupo
+NAME_CONTRACT_TYPE,tipo de préstamo solicitado (préstamo en efectivo o crédito renovable),categoría,préstamo
+FLAG_OWN_CAR,si tiene coche en propiedad,sí/no,patrimonio
+FLAG_OWN_REALTY,si tiene una vivienda en propiedad,sí/no,patrimonio
+CNT_CHILDREN,número de hijos,n.º de hijos,personal
+AMT_INCOME_TOTAL,ingresos anuales del solicitante,unidades monetarias/año,económica
+AMT_CREDIT,importe del préstamo solicitado,unidades monetarias,préstamo
+AMT_ANNUITY,importe anual de las cuotas del préstamo,unidades monetarias/año,préstamo
+NAME_TYPE_SUITE,persona que acompañaba al solicitante al presentar la solicitud,categoría,solicitud
+NAME_INCOME_TYPE,"tipo de ingresos del solicitante (asalariado, pensionista, autónomo...)",categoría,laboral
+NAME_EDUCATION_TYPE,nivel de estudios,categoría,personal
+NAME_FAMILY_STATUS,estado civil,categoría,personal
+NAME_HOUSING_TYPE,"situación de vivienda (propia, alquiler, con los padres...)",categoría,vivienda
+REGION_POPULATION_RELATIVE,densidad de población de la región en la que vive,índice normalizado,residencia
+FLAG_EMP_PHONE,si ha facilitado el teléfono de su empresa,sí/no,laboral
+FLAG_WORK_PHONE,si ha facilitado un teléfono del trabajo,sí/no,laboral
+FLAG_PHONE,si ha facilitado un teléfono fijo,sí/no,contacto
+FLAG_EMAIL,si ha facilitado un correo electrónico,sí/no,contacto
+OCCUPATION_TYPE,ocupación del solicitante,categoría,laboral
+CNT_FAM_MEMBERS,número de miembros de la unidad familiar,n.º de personas,personal
+REGION_RATING_CLIENT,"valoración de la entidad sobre la región en la que vive (1 = mejor, 3 = peor)",1 a 3,residencia
+WEEKDAY_APPR_PROCESS_START,día de la semana en que se presentó la solicitud,día,solicitud
+HOUR_APPR_PROCESS_START,hora del día en que se presentó la solicitud,hora,solicitud
+REG_REGION_NOT_LIVE_REGION,si su dirección oficial y la de contacto están en regiones distintas,sí/no,residencia
+REG_REGION_NOT_WORK_REGION,si su dirección oficial y la del trabajo están en regiones distintas,sí/no,residencia
+LIVE_REGION_NOT_WORK_REGION,si vive y trabaja en regiones distintas,sí/no,residencia
+REG_CITY_NOT_LIVE_CITY,si su dirección oficial y la de contacto están en ciudades distintas,sí/no,residencia
+REG_CITY_NOT_WORK_CITY,si su dirección oficial y la del trabajo están en ciudades distintas,sí/no,residencia
+LIVE_CITY_NOT_WORK_CITY,si vive y trabaja en ciudades distintas,sí/no,residencia
+ORGANIZATION_TYPE,tipo de empresa u organización en la que trabaja,categoría,laboral
+EXT_SOURCE_1,puntuación de solvencia de una fuente externa (n.º 1); un valor más alto indica mayor solvencia,puntuación de 0 a 1,externa
+EXT_SOURCE_2,puntuación de solvencia de una fuente externa (n.º 2); un valor más alto indica mayor solvencia,puntuación de 0 a 1,externa
+EXT_SOURCE_3,puntuación de solvencia de una fuente externa (n.º 3); un valor más alto indica mayor solvencia,puntuación de 0 a 1,externa
+APARTMENTS_AVG,tamaño de las viviendas del edificio en el que reside,índice normalizado,vivienda
+BASEMENTAREA_AVG,superficie de sótano del edificio en el que reside,índice normalizado,vivienda
+YEARS_BEGINEXPLUATATION_AVG,antigüedad de uso del edificio en el que reside,índice normalizado,vivienda
+ELEVATORS_AVG,número de ascensores del edificio en el que reside,índice normalizado,vivienda
+ENTRANCES_AVG,número de portales del edificio en el que reside,índice normalizado,vivienda
+FLOORSMAX_AVG,número de plantas del edificio en el que reside,índice normalizado,vivienda
+LANDAREA_AVG,superficie de terreno del edificio en el que reside,índice normalizado,vivienda
+NONLIVINGAREA_AVG,superficie no residencial del edificio en el que reside,índice normalizado,vivienda
+FONDKAPREMONT_MODE,tipo de fondo de reparaciones del edificio,categoría,vivienda
+HOUSETYPE_MODE,tipo de edificio en el que reside,categoría,vivienda
+TOTALAREA_MODE,superficie total del edificio en el que reside,índice normalizado,vivienda
+WALLSMATERIAL_MODE,material de construcción del edificio,categoría,vivienda
+EMERGENCYSTATE_MODE,si el edificio está en estado de emergencia,categoría,vivienda
+OBS_30_CNT_SOCIAL_CIRCLE,personas de su entorno con historial crediticio observado y algún retraso de 30 días,n.º de personas,entorno
+DEF_30_CNT_SOCIAL_CIRCLE,personas de su entorno que impagaron con más de 30 días de retraso,n.º de personas,entorno
+DEF_60_CNT_SOCIAL_CIRCLE,personas de su entorno que impagaron con más de 60 días de retraso,n.º de personas,entorno
+FLAG_DOCUMENT_3,si aportó el documento n.º 3 de la solicitud,sí/no,documentación
+FLAG_DOCUMENT_5,si aportó el documento n.º 5 de la solicitud,sí/no,documentación
+FLAG_DOCUMENT_6,si aportó el documento n.º 6 de la solicitud,sí/no,documentación
+FLAG_DOCUMENT_8,si aportó el documento n.º 8 de la solicitud,sí/no,documentación
+FLAG_DOCUMENT_16,si aportó el documento n.º 16 de la solicitud,sí/no,documentación
+FLAG_DOCUMENT_18,si aportó el documento n.º 18 de la solicitud,sí/no,documentación
+AMT_REQ_CREDIT_BUREAU_HOUR,consultas a registros de crédito sobre el solicitante en la hora anterior a la solicitud,n.º de consultas,historial
+AMT_REQ_CREDIT_BUREAU_DAY,consultas a registros de crédito sobre el solicitante en el día anterior a la solicitud,n.º de consultas,historial
+AMT_REQ_CREDIT_BUREAU_WEEK,consultas a registros de crédito sobre el solicitante en la semana anterior a la solicitud,n.º de consultas,historial
+AMT_REQ_CREDIT_BUREAU_MON,consultas a registros de crédito sobre el solicitante en el mes anterior a la solicitud,n.º de consultas,historial
+AMT_REQ_CREDIT_BUREAU_QRT,consultas a registros de crédito sobre el solicitante en los tres meses anteriores,n.º de consultas,historial
+AMT_REQ_CREDIT_BUREAU_YEAR,consultas a registros de crédito sobre el solicitante en el último año,n.º de consultas,historial
+EDAD,edad del solicitante,años,sensible
+ANIOS_EMPLEO,antigüedad en el empleo actual,años,laboral
+ANIOS_REGISTRO,tiempo desde el último cambio de sus datos de registro,años,contacto
+ANIOS_DOCUMENTO_ID,tiempo desde la última renovación de su documento de identidad,años,contacto
+ANIOS_CAMBIO_TELEFONO,tiempo desde el último cambio de teléfono,años,contacto
+SEXO,sexo del solicitante,categoría,sensible
+RATIO_CREDITO_INGRESOS,importe del préstamo en relación con los ingresos anuales,veces los ingresos anuales,préstamo
+RATIO_CUOTA_INGRESOS,parte de los ingresos anuales que se destinaría a pagar las cuotas,proporción de los ingresos,préstamo
+RATIO_CUOTA_CREDITO,cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto),proporción del préstamo,préstamo
+RATIO_BIEN_CREDITO,precio del bien que se quiere financiar en relación con el importe del préstamo,proporción del préstamo,préstamo

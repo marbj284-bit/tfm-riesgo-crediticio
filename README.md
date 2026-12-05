@@ -20,6 +20,8 @@ src/config.py      rutas, semilla y parámetros
 src/preparacion.py fase 2: limpieza, partición y selección de variables
 src/modelos.py     fase 3: pipelines, espacios de búsqueda, métricas y umbral
 src/entrenar_modelos.py  fase 3: ajuste de hiperparámetros (≈ 1 h 25 min)
+src/diccionario.py       descripción en español de las variables (para las explicaciones)
+src/interpretabilidad.py fase 4: SHAP, LIME, permutación, importancia nativa y comparación
 ```
 
 ## Notebooks
@@ -29,6 +31,7 @@ src/entrenar_modelos.py  fase 3: ajuste de hiperparámetros (≈ 1 h 25 min)
 | `00_exploracion_datos.ipynb` | 2 | Exploración inicial del conjunto de datos |
 | `01_preprocesamiento.ipynb` | 2 | Limpieza, partición 70/15/15 y selección de variables |
 | `02_modelos.ipynb` | 3 | Comparación de modelos, umbral y evaluación en prueba (requiere ejecutar antes `python -m src.entrenar_modelos`) |
+| `03_interpretabilidad.ipynb` | 4 | Variables relevantes con SHAP, LIME, permutación e importancia nativa; selección de las 100 solicitudes (≈ 2 min) |
 
 ## Reproducir
 
