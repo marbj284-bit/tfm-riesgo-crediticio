@@ -1,0 +1,2902 @@
+{
+ "388028": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9415
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3482
+  },
+  {
+   "orden": 3,
+   "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+   "descripcion": "personas de su entorno que impagaron con más de 60 días de retraso",
+   "valor": "2 personas",
+   "valor_habitual": "0 personas",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1767
+  }
+ ],
+ "268368": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,24 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6565
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.181
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_REGISTRO",
+   "descripcion": "tiempo desde el último cambio de sus datos de registro",
+   "valor": "0,4 años",
+   "valor_habitual": "12,3 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1149
+  }
+ ],
+ "349642": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,19 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6463
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,23 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3845
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "2,1 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1339
+  }
+ ],
+ "174917": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,23 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4669
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "67,8 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3396
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,5 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2436
+  }
+ ],
+ "254181": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,00 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0841
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,30 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3883
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "8,0 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3216
+  }
+ ],
+ "436288": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,09 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7119
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2932
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1963
+  }
+ ],
+ "208419": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,11 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7464
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "1,4 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1454
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,0 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1227
+  }
+ ],
+ "283949": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,12 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6801
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "3,4 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1237
+  },
+  {
+   "orden": 3,
+   "variable": "REGION_RATING_CLIENT",
+   "descripcion": "valoración de la entidad sobre la región en la que vive (1 = mejor, 3 = peor)",
+   "valor": "3,000",
+   "valor_habitual": "2,000",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1111
+  }
+ ],
+ "154542": [
+  {
+   "orden": 1,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3466
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2358
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "2,0 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1662
+  }
+ ],
+ "147152": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,25 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5293
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,23 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.382
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "33.548 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1065
+  }
+ ],
+ "381649": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,12 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0417
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5631
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "82,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1094
+  }
+ ],
+ "217773": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6302
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2157
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_INGRESOS",
+   "descripcion": "parte de los ingresos anuales que se destinaría a pagar las cuotas",
+   "valor": "43,7 %",
+   "valor_habitual": "16,3 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1954
+  }
+ ],
+ "114786": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,08 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.1707
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2897
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,28 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2622
+  }
+ ],
+ "175669": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,33 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3474
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3267
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "33.282 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1171
+  }
+ ],
+ "339754": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7356
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,0 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3067
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.297
+  }
+ ],
+ "310348": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,13 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6004
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5385
+  },
+  {
+   "orden": 3,
+   "variable": "REG_CITY_NOT_LIVE_CITY",
+   "descripcion": "si su dirección oficial y la de contacto están en ciudades distintas",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1129
+  }
+ ],
+ "300890": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3262
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,26 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3118
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,0 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3072
+  }
+ ],
+ "293484": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,10 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6789
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,23 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5958
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3913
+  }
+ ],
+ "262614": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,30 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4417
+  },
+  {
+   "orden": 2,
+   "variable": "ORGANIZATION_TYPE",
+   "descripcion": "tipo de empresa u organización en la que trabaja",
+   "valor": "Construction",
+   "valor_habitual": "Business Entity Type 3",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2079
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_INGRESOS",
+   "descripcion": "parte de los ingresos anuales que se destinaría a pagar las cuotas",
+   "valor": "38,6 %",
+   "valor_habitual": "16,3 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1193
+  }
+ ],
+ "311615": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,13 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6403
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3435
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_INGRESOS",
+   "descripcion": "parte de los ingresos anuales que se destinaría a pagar las cuotas",
+   "valor": "45,0 %",
+   "valor_habitual": "16,3 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1772
+  }
+ ],
+ "148495": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6697
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5231
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "79,1 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1055
+  }
+ ],
+ "209559": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,04 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0062
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "1,0 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2146
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,36 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1855
+  }
+ ],
+ "451579": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6989
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,31 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2781
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1737
+  }
+ ],
+ "302554": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,30 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4234
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,24 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3833
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,1 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1246
+  }
+ ],
+ "305720": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,06 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9546
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.571
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_INGRESOS",
+   "descripcion": "parte de los ingresos anuales que se destinaría a pagar las cuotas",
+   "valor": "45,3 %",
+   "valor_habitual": "16,3 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1176
+  }
+ ],
+ "316392": [
+  {
+   "orden": 1,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3093
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "dato no disponible",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1213
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_REGISTRO",
+   "descripcion": "tiempo desde el último cambio de sus datos de registro",
+   "valor": "0,7 años",
+   "valor_habitual": "12,3 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.097
+  }
+ ],
+ "148346": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,08 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6936
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4304
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.247
+  }
+ ],
+ "342316": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,29 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3704
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,17 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2869
+  },
+  {
+   "orden": 3,
+   "variable": "FLAG_WORK_PHONE",
+   "descripcion": "si ha facilitado un teléfono del trabajo",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1212
+  }
+ ],
+ "455040": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,19 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5731
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4788
+  },
+  {
+   "orden": 3,
+   "variable": "FLAG_WORK_PHONE",
+   "descripcion": "si ha facilitado un teléfono del trabajo",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1768
+  }
+ ],
+ "113944": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,07 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6878
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5476
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,7 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2309
+  }
+ ],
+ "336821": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,07 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.2569
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,5 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3288
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2557
+  }
+ ],
+ "351395": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,27 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3694
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3381
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "dato no disponible",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.0979
+  }
+ ],
+ "165030": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,20 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6302
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,13 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.534
+  },
+  {
+   "orden": 3,
+   "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+   "descripcion": "personas de su entorno que impagaron con más de 60 días de retraso",
+   "valor": "2 personas",
+   "valor_habitual": "0 personas",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1306
+  }
+ ],
+ "383740": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,25 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4427
+  },
+  {
+   "orden": 2,
+   "variable": "FLAG_WORK_PHONE",
+   "descripcion": "si ha facilitado un teléfono del trabajo",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1338
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "dato no disponible",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1258
+  }
+ ],
+ "252148": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,03 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9967
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3375
+  },
+  {
+   "orden": 3,
+   "variable": "REGION_RATING_CLIENT",
+   "descripcion": "valoración de la entidad sobre la región en la que vive (1 = mejor, 3 = peor)",
+   "valor": "3,000",
+   "valor_habitual": "2,000",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.0929
+  }
+ ],
+ "237941": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,16 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7597
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,11 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5612
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5169
+  }
+ ],
+ "183569": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,13 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0499
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3249
+  },
+  {
+   "orden": 3,
+   "variable": "FLAG_OWN_CAR",
+   "descripcion": "si tiene coche en propiedad",
+   "valor": "no",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.0535
+  }
+ ],
+ "126097": [
+  {
+   "orden": 1,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "2,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4505
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_INGRESOS",
+   "descripcion": "parte de los ingresos anuales que se destinaría a pagar las cuotas",
+   "valor": "64,0 %",
+   "valor_habitual": "16,3 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2897
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CREDITO_INGRESOS",
+   "descripcion": "importe del préstamo en relación con los ingresos anuales",
+   "valor": "22,73 veces sus ingresos anuales",
+   "valor_habitual": "3,25 veces sus ingresos anuales",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2278
+  }
+ ],
+ "279654": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7287
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,25 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3475
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3252
+  }
+ ],
+ "446024": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,13 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.8903
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1967
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1161
+  }
+ ],
+ "157062": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,09 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.2374
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "83,5 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.132
+  },
+  {
+   "orden": 3,
+   "variable": "APARTMENTS_AVG",
+   "descripcion": "tamaño de las viviendas del edificio en el que reside",
+   "valor": "0,025",
+   "valor_habitual": "0,088",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.0815
+  }
+ ],
+ "308119": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,16 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5948
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2999
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_CAMBIO_TELEFONO",
+   "descripcion": "tiempo desde el último cambio de teléfono",
+   "valor": "1,3 años",
+   "valor_habitual": "2,1 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1303
+  }
+ ],
+ "128944": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,17 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7335
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,28 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2662
+  },
+  {
+   "orden": 3,
+   "variable": "EDAD",
+   "descripcion": "edad del solicitante",
+   "valor": "60,8 años",
+   "valor_habitual": "43,1 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1787
+  }
+ ],
+ "142774": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5296
+  },
+  {
+   "orden": 2,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "46.094 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1117
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "2,2 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1082
+  }
+ ],
+ "102650": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7792
+  },
+  {
+   "orden": 2,
+   "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+   "descripcion": "personas de su entorno que impagaron con más de 60 días de retraso",
+   "valor": "1 persona",
+   "valor_habitual": "0 personas",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1214
+  },
+  {
+   "orden": 3,
+   "variable": "EDAD",
+   "descripcion": "edad del solicitante",
+   "valor": "64,0 años",
+   "valor_habitual": "43,1 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1084
+  }
+ ],
+ "376913": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,20 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6735
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5412
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "79,1 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1309
+  }
+ ],
+ "182648": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,01 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.2673
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,0 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1461
+  },
+  {
+   "orden": 3,
+   "variable": "FLAG_WORK_PHONE",
+   "descripcion": "si ha facilitado un teléfono del trabajo",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.085
+  }
+ ],
+ "330605": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,23 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6941
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1952
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "82,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1083
+  }
+ ],
+ "254337": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,07 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9649
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4143
+  },
+  {
+   "orden": 3,
+   "variable": "FLAG_WORK_PHONE",
+   "descripcion": "si ha facilitado un teléfono del trabajo",
+   "valor": "sí",
+   "valor_habitual": "no",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1691
+  }
+ ],
+ "389274": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,28 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3498
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3071
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2077
+  }
+ ],
+ "190480": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,10 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.676
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,21 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6068
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "6,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3997
+  }
+ ],
+ "131578": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6588
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,3 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3246
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1695
+  }
+ ],
+ "206129": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,28 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3368
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,30 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3059
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1766
+  }
+ ],
+ "127995": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2096
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1715
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "35.618 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.14
+  }
+ ],
+ "258280": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,12 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9939
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1672
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,27 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1616
+  }
+ ],
+ "159143": [
+  {
+   "orden": 1,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3863
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,37 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2045
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1756
+  }
+ ],
+ "351162": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,03 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9774
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "0,6 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1905
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1743
+  }
+ ],
+ "211167": [
+  {
+   "orden": 1,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2582
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,40 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2351
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "2,3 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1493
+  }
+ ],
+ "224902": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,33 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2589
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,1 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1588
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1499
+  }
+ ],
+ "310063": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,30 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3599
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3408
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1565
+  }
+ ],
+ "228370": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7453
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,1 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2482
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1672
+  }
+ ],
+ "112752": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,03 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0047
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,28 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3457
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "70,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3412
+  }
+ ],
+ "453633": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,17 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7469
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "8,1 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2503
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1471
+  }
+ ],
+ "100452": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,27 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3593
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2179
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "36.392 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1164
+  }
+ ],
+ "199354": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,20 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3165
+  },
+  {
+   "orden": 2,
+   "variable": "APARTMENTS_AVG",
+   "descripcion": "tamaño de las viviendas del edificio en el que reside",
+   "valor": "0,008",
+   "valor_habitual": "0,088",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2237
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_REGISTRO",
+   "descripcion": "tiempo desde el último cambio de sus datos de registro",
+   "valor": "0,4 años",
+   "valor_habitual": "12,3 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2118
+  }
+ ],
+ "359334": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.8818
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1774
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,39 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1642
+  }
+ ],
+ "320051": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,29 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3252
+  },
+  {
+   "orden": 2,
+   "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+   "descripcion": "personas de su entorno que impagaron con más de 60 días de retraso",
+   "valor": "4 personas",
+   "valor_habitual": "0 personas",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2572
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2374
+  }
+ ],
+ "229056": [
+  {
+   "orden": 1,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2425
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "86,3 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1001
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "2,6 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.0925
+  }
+ ],
+ "216852": [
+  {
+   "orden": 1,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2399
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1989
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "1,0 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1945
+  }
+ ],
+ "373695": [
+  {
+   "orden": 1,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2675
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_REGISTRO",
+   "descripcion": "tiempo desde el último cambio de sus datos de registro",
+   "valor": "1,4 años",
+   "valor_habitual": "12,3 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1597
+  },
+  {
+   "orden": 3,
+   "variable": "APARTMENTS_AVG",
+   "descripcion": "tamaño de las viviendas del edificio en el que reside",
+   "valor": "0,017",
+   "valor_habitual": "0,088",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1504
+  }
+ ],
+ "353327": [
+  {
+   "orden": 1,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "8,0 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4294
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2008
+  },
+  {
+   "orden": 3,
+   "variable": "DEF_60_CNT_SOCIAL_CIRCLE",
+   "descripcion": "personas de su entorno que impagaron con más de 60 días de retraso",
+   "valor": "1 persona",
+   "valor_habitual": "0 personas",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1388
+  }
+ ],
+ "435355": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,21 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5223
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2086
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "45.630 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1228
+  }
+ ],
+ "337357": [
+  {
+   "orden": 1,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "7,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5573
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.197
+  },
+  {
+   "orden": 3,
+   "variable": "AMT_ANNUITY",
+   "descripcion": "importe anual de las cuotas del préstamo",
+   "valor": "35.685 unidades monetarias al año",
+   "valor_habitual": "24.903 unidades monetarias al año",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1117
+  }
+ ],
+ "128649": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,12 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6809
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2429
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "0,9 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1798
+  }
+ ],
+ "232068": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,16 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7529
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "6,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.451
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2943
+  }
+ ],
+ "412805": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5265
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2122
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.178
+  }
+ ],
+ "243410": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,00 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9972
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,09 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.678
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "9,2 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1452
+  }
+ ],
+ "121694": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,05 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.8471
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,26 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4764
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "6,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3718
+  }
+ ],
+ "350496": [
+  {
+   "orden": 1,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1847
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "6,7 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.136
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "82,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1273
+  }
+ ],
+ "434161": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,03 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7598
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2716
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1864
+  }
+ ],
+ "298369": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,10 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9311
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,10 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5873
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,26 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2496
+  }
+ ],
+ "273659": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,07 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7804
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.167
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "0,7 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1644
+  }
+ ],
+ "296493": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,19 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4801
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2779
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "1,2 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.245
+  }
+ ],
+ "203759": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6059
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "0,19 sobre 1",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2125
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "0,7 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1918
+  }
+ ],
+ "144956": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,32 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3504
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3007
+  },
+  {
+   "orden": 3,
+   "variable": "EDAD",
+   "descripcion": "edad del solicitante",
+   "valor": "64,9 años",
+   "valor_habitual": "43,1 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2897
+  }
+ ],
+ "318373": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,18 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4968
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2973
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2644
+  }
+ ],
+ "274590": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,00 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.2605
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,37 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1862
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1748
+  }
+ ],
+ "220127": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,03 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0212
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2543
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "3,3 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1176
+  }
+ ],
+ "268782": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,33 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3751
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2199
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,8 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1815
+  }
+ ],
+ "224186": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,02 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.069
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.227
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "75,9 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2195
+  }
+ ],
+ "329111": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,12 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7841
+  },
+  {
+   "orden": 2,
+   "variable": "ANIOS_DOCUMENTO_ID",
+   "descripcion": "tiempo desde la última renovación de su documento de identidad",
+   "valor": "0,7 años",
+   "valor_habitual": "8,9 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2418
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2309
+  }
+ ],
+ "174547": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,16 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5838
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,25 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5249
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1713
+  }
+ ],
+ "106459": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,26 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4426
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1942
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "8,1 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1677
+  }
+ ],
+ "201477": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,08 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 1.0848
+  },
+  {
+   "orden": 2,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,36 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2113
+  },
+  {
+   "orden": 3,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1733
+  }
+ ],
+ "202367": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,16 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.5955
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2443
+  },
+  {
+   "orden": 3,
+   "variable": "ANIOS_EMPLEO",
+   "descripcion": "antigüedad en el empleo actual",
+   "valor": "0,5 años",
+   "valor_habitual": "4,5 años",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.209
+  }
+ ],
+ "353139": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,09 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.7347
+  },
+  {
+   "orden": 2,
+   "variable": "SEXO",
+   "descripcion": "sexo del solicitante",
+   "valor": "hombre",
+   "valor_habitual": "mujer",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2846
+  },
+  {
+   "orden": 3,
+   "variable": "NAME_FAMILY_STATUS",
+   "descripcion": "estado civil",
+   "valor": "separado/a",
+   "valor_habitual": "casado/a",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1217
+  }
+ ],
+ "297666": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_2",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)",
+   "valor": "0,22 sobre 1",
+   "valor_habitual": "0,57 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.4447
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "4,9 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3643
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,27 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3471
+  }
+ ],
+ "442218": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,19 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.6883
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,5 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3071
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2814
+  }
+ ],
+ "169526": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,14 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.8737
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,5 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.3208
+  },
+  {
+   "orden": 3,
+   "variable": "RATIO_BIEN_CREDITO",
+   "descripcion": "precio del bien que se quiere financiar en relación con el importe del préstamo",
+   "valor": "71,6 %",
+   "valor_habitual": "89,4 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.2213
+  }
+ ],
+ "340473": [
+  {
+   "orden": 1,
+   "variable": "EXT_SOURCE_3",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)",
+   "valor": "0,11 sobre 1",
+   "valor_habitual": "0,54 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.9357
+  },
+  {
+   "orden": 2,
+   "variable": "RATIO_CUOTA_CREDITO",
+   "descripcion": "cuota anual en relación con el importe del préstamo (un valor alto indica un plazo de devolución más corto)",
+   "valor": "5,4 %",
+   "valor_habitual": "5,0 %",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1533
+  },
+  {
+   "orden": 3,
+   "variable": "EXT_SOURCE_1",
+   "descripcion": "puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)",
+   "valor": "dato no disponible",
+   "valor_habitual": "0,51 sobre 1",
+   "efecto": "aumenta el riesgo",
+   "contribucion_shap": 0.1263
+  }
+ ]
+}

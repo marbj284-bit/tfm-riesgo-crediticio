@@ -40,9 +40,9 @@ DICCIONARIO: dict[str, tuple[str, str, str]] = {
     "FLAG_EMP_PHONE": ("si ha facilitado el teléfono de su empresa", "sí/no", "laboral"),
     "FLAG_WORK_PHONE": ("si ha facilitado un teléfono del trabajo", "sí/no", "laboral"),
     # --- Puntuaciones externas
-    "EXT_SOURCE_1": ("puntuación de solvencia de una fuente externa (n.º 1); un valor más alto indica mayor solvencia", "puntuación de 0 a 1", "externa"),
-    "EXT_SOURCE_2": ("puntuación de solvencia de una fuente externa (n.º 2); un valor más alto indica mayor solvencia", "puntuación de 0 a 1", "externa"),
-    "EXT_SOURCE_3": ("puntuación de solvencia de una fuente externa (n.º 3); un valor más alto indica mayor solvencia", "puntuación de 0 a 1", "externa"),
+    "EXT_SOURCE_1": ("puntuación de solvencia de una fuente externa n.º 1 (un valor más alto indica mayor solvencia)", "puntuación de 0 a 1", "externa"),
+    "EXT_SOURCE_2": ("puntuación de solvencia de una fuente externa n.º 2 (un valor más alto indica mayor solvencia)", "puntuación de 0 a 1", "externa"),
+    "EXT_SOURCE_3": ("puntuación de solvencia de una fuente externa n.º 3 (un valor más alto indica mayor solvencia)", "puntuación de 0 a 1", "externa"),
     # --- Consultas al registro de crédito
     "AMT_REQ_CREDIT_BUREAU_HOUR": ("consultas a registros de crédito sobre el solicitante en la hora anterior a la solicitud", "n.º de consultas", "historial"),
     "AMT_REQ_CREDIT_BUREAU_DAY": ("consultas a registros de crédito sobre el solicitante en el día anterior a la solicitud", "n.º de consultas", "historial"),
@@ -132,6 +132,10 @@ VALORES: dict[str, dict[str, str]] = {
         "HR staff": "recursos humanos", "IT staff": "informático", "Desconocido": "no indicada",
     },
     "SEXO": {"F": "mujer", "M": "hombre"},
+    "WEEKDAY_APPR_PROCESS_START": {
+        "MONDAY": "lunes", "TUESDAY": "martes", "WEDNESDAY": "miércoles", "THURSDAY": "jueves",
+        "FRIDAY": "viernes", "SATURDAY": "sábado", "SUNDAY": "domingo",
+    },
 }
 
 
